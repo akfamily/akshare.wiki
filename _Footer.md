@@ -1,1 +1,1 @@
-This is a footer of AkShare
+For more information, please visit AkShare's [documentation](https://akshare.readthedocs.io)
