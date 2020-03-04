@@ -1,0 +1,1 @@
+![Mindmap](https://github.com/jindaxiang/akshare/blob/master/example/images/AkShare.png)
