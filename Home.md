@@ -8,4 +8,4 @@
 - Provide more interface
 - Imporve interface's robust
 # Interface
-![Mindmap](https://github.com/jindaxiang/akshare/blob/master/example/images/AKShare.png)
+![Mindmap](https://github.com/jindaxiang/akshare/blob/master/example/images/AkShare.png)
