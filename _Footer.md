@@ -1,1 +1,1 @@
-For more information, please visit AkShare's [documentation](https://akshare.readthedocs.io)
+For more information, please visit AKShare's [documentation](https://akshare.akfamily.xyz)
